@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>عرب تيوب | ArabTube 🔴</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav style="background: white; padding: 10px; border-bottom: 2px solid red; display: flex; justify-content: space-between;">
+        <h2 style="color: red; margin: 0;">🔴 عرب تيوب</h2>
+        <input type="text" id="vTitle" placeholder="عنوان الفيديو..." style="padding: 5px; border-radius: 20px; border: 1px solid #ccc; width: 50%;">
+        <button onclick="post()" style="background: red; color: white; border: none; padding: 5px 15px; border-radius: 20px; cursor: pointer;">نشر +</button>
+    </nav>
+    <div id="feed" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; padding: 20px;"></div>
+    <script src="script.js"></script>
+</body>
+</html>
